@@ -1,0 +1,23 @@
+Items: {
+	AngleBlockItem: {
+		DisplayName: Angle Block
+		Tooltip: Can be placed in the air
+	}
+
+	AngleCore: {
+		DisplayName: Angle Core
+		Tooltip:
+			'''
+			Unlock the ability to place any block in the air
+			The ability could be toggled at the left top of the inventory
+			You still need to be close to the placing position to place the block
+			'''
+	}
+}
+
+BuilderToggles: {
+	AngleToggle: {
+		On: Angle Core On
+		Off: Angle Core Off
+	}
+}

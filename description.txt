@@ -1,0 +1,7 @@
+此模组添加了天使方块和天使核心。
+天使方块可以凭空放置在任意位置，天使核心可以使用以获得凭空放置任意方块的能力，在背包左上角处可切换此功能。
+此模组并未去除距离限制，你仍需距离放置位置足够近以放置方块。
+
+This mod add the angle block and the angle core.
+the angle block can be placed in the air, and the angle core can be used to unlock the ability to place any block in the air, which could be toggled at the left top of the inventory.
+This mod doesn't remove the distance limit. You still need to be close to the placing position to place the block.

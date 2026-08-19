@@ -1,0 +1,23 @@
+Items: {
+	AngleBlockItem: {
+		DisplayName: 天使方块
+		Tooltip: 可以凭空放置
+	}
+
+	AngleCore: {
+		DisplayName: 天使核心
+		Tooltip:
+			'''
+			使用以获得凭空放置任意方块的能力
+			在背包左上角处可切换此功能
+			你仍需距离放置位置足够近以放置方块
+			'''
+	}
+}
+
+BuilderToggles: {
+	AngleToggle: {
+		On: 天使核心开
+		Off: 天使核心关
+	}
+}

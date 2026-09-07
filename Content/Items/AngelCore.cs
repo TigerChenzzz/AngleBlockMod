@@ -6,7 +6,8 @@ using Terraria.ModLoader;
 
 namespace AngleBlockMod.Content.Items;
 
-public class AngleCore : ModItem {
+[LegacyName("AngleCore")]
+public class AngelCore : ModItem {
     public override void SetStaticDefaults() {
         Item.ResearchUnlockCount = 1;
     }
@@ -27,18 +28,18 @@ public class AngleCore : ModItem {
 
     public override void AddRecipes() {
         CreateRecipe()
-            .AddIngredient(ModContent.ItemType<AngleBlockItem>(), 4)
+            .AddIngredient(ModContent.ItemType<AngelBlockItem>(), 4)
             .AddIngredient(ItemID.Diamond, 1)
             .AddTile(TileID.WorkBenches)
             .Register();
     }
 
     public override bool CanUseItem(Player player) {
-        return player.TryGetModPlayer(out AngleDataPlayer modPlayer) && !modPlayer.AngleBlockUnlocked;
+        return player.TryGetModPlayer(out AngelDataPlayer modPlayer) && !modPlayer.AngleBlockUnlocked;
     }
 
     public override bool? UseItem(Player player) {
-        if (!player.TryGetModPlayer(out AngleDataPlayer modPlayer) || modPlayer.AngleBlockUnlocked) {
+        if (!player.TryGetModPlayer(out AngelDataPlayer modPlayer) || modPlayer.AngleBlockUnlocked) {
             return false;
         }
         modPlayer.AngleBlockUnlocked = true;

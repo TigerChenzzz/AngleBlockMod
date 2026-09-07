@@ -1,11 +1,11 @@
 Items: {
-	AngleBlockItem: {
-		DisplayName: Angle Block
+	AngelBlockItem: {
+		DisplayName: Angel Block
 		Tooltip: Can be placed in the air
 	}
 
-	AngleCore: {
-		DisplayName: Angle Core
+	AngelCore: {
+		DisplayName: Angel Core
 		Tooltip:
 			'''
 			Unlock the ability to place any block in the air
@@ -16,8 +16,8 @@ Items: {
 }
 
 BuilderToggles: {
-	AngleToggle: {
-		On: Angle Core On
-		Off: Angle Core Off
+	AngelToggle: {
+		On: Angel Core On
+		Off: Angel Core Off
 	}
 }

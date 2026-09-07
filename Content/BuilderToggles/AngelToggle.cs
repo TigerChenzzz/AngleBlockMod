@@ -7,10 +7,11 @@ using Terraria.ModLoader;
 
 namespace AngleBlockMod.Content.BuilderToggles;
 
-public class AngleToggle : BuilderToggle {
+[LegacyName("AngleToggle")]
+public class AngelToggle : BuilderToggle {
     public override string HoverTexture => Texture + "_Hover";
 
-    public override bool Active() => Main.LocalPlayer.TryGetModPlayer(out AngleDataPlayer modPlayer) && modPlayer.AngleBlockUnlocked;
+    public override bool Active() => Main.LocalPlayer.TryGetModPlayer(out AngelDataPlayer modPlayer) && modPlayer.AngleBlockUnlocked;
 
     #region Display Value
     private static LocalizedText? DisplayValueOn;
@@ -35,9 +36,9 @@ public class AngleToggle : BuilderToggle {
 public static class AngleToggleExtensions {
     extension(Player player) {
         public int AngleToggleState {
-            get => ModContent.GetInstance<AngleToggle>() is { } toggle ? player.builderAccStatus[toggle.Type] : 0;
+            get => ModContent.GetInstance<AngelToggle>() is { } toggle ? player.builderAccStatus[toggle.Type] : 0;
             set {
-                if (ModContent.GetInstance<AngleToggle>() is { } toggle) {
+                if (ModContent.GetInstance<AngelToggle>() is { } toggle) {
                     player.builderAccStatus[toggle.Type] = value;
                 }
             }

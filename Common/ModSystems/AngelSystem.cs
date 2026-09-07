@@ -6,7 +6,7 @@ using Terraria.ModLoader;
 
 namespace AngleBlockMod.Common.ModSystems;
 
-public class AngleSystem : ModSystem {
+public class AngelSystem : ModSystem {
     public override void Load() {
         On_Player.PlaceThing_Tiles += PlacingThing_Tiles;
         On_Player.PlaceThing_Walls += PlacingThing_Walls;
@@ -14,7 +14,7 @@ public class AngleSystem : ModSystem {
 
     private void PlacingThing_Tiles(On_Player.orig_PlaceThing_Tiles orig, Player self) {
         var item = self.inventory[self.selectedItem];
-        if ((item == null || item.type != ModContent.ItemType<AngleBlockItem>())
+        if ((item == null || item.type != ModContent.ItemType<AngelBlockItem>())
             && self.AngleToggleState == 0) {
             orig(self);
             return;

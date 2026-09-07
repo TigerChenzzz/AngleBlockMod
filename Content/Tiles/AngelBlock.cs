@@ -4,7 +4,8 @@ using Terraria.ModLoader;
 
 namespace AngleBlockMod.Content.Tiles;
 
-public class AngleBlock : ModTile {
+[LegacyName("AngleBlock")]
+public class AngelBlock : ModTile {
     public override void SetStaticDefaults() {
         Main.tileSolid[Type] = true;
         DustType = DustID.Frost;

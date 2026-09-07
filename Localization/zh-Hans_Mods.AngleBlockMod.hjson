@@ -1,10 +1,10 @@
 Items: {
-	AngleBlockItem: {
+	AngelBlockItem: {
 		DisplayName: 天使方块
 		Tooltip: 可以凭空放置
 	}
 
-	AngleCore: {
+	AngelCore: {
 		DisplayName: 天使核心
 		Tooltip:
 			'''
@@ -16,7 +16,7 @@ Items: {
 }
 
 BuilderToggles: {
-	AngleToggle: {
+	AngelToggle: {
 		On: 天使核心开
 		Off: 天使核心关
 	}

@@ -5,7 +5,8 @@ using Terraria.ModLoader.IO;
 
 namespace AngleBlockMod.Common.ModPlayers;
 
-public class AngleDataPlayer : ModPlayer {
+[LegacyName("AngleDataPlayer")]
+public class AngelDataPlayer : ModPlayer {
     public bool AngleBlockUnlocked { get; set; }
 
     #region IO

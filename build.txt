@@ -1,4 +1,4 @@
-displayName = Angle Block
+displayName = Angel Block
 author = Tigerzzz
-version = 0.1.0
+version = 0.1.0.1
 buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, .git\*, .*, Properties\*
